@@ -1,7 +1,7 @@
 locals {
-  project = var.context.project
-  tags = var.context.tags
-  role_name = "${local.project}DataLifecycleManagerDefaultRole"
+  project   = var.context.project
+  tags      = var.context.tags
+  role_name = var.role_name != null ? var.role_name : "${local.project}DataLifecycleManagerDefaultRole"
   role_trusted_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
