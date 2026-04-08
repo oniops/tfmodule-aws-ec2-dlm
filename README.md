@@ -184,6 +184,13 @@ module "dlmRule401" {
         <td>yes</td>
     </tr>
     <tr>
+        <td>role_name</td>
+        <td>A name for the DLM IAM Role</td>
+        <td>string</td>
+        <td>null</td>
+        <td>no</td>
+    </tr>
+    <tr>
         <td>execution_role_arn</td>
         <td>The ARN of an IAM role that is able to be assumed by the DLM service.</td>
         <td>string</td>
