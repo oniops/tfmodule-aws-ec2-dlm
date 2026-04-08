@@ -5,6 +5,7 @@ variable "create" {
 
 variable "role_name" {
   type        = string
+  default     = null
   description = "A name for the DLM IAM Role"
 }
 
